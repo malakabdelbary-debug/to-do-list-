@@ -1,0 +1,134 @@
+html,body{
+    background-color: #37517e;
+}
+@keyframes up-down{
+0% {transform: translateY(0);}
+100%{transform: translateY(-15px);}}
+.animated{
+    animation: up-down 2s ease-in-out infinite alternate-reverse both;
+}
+.btn-watch-video:hover {
+    color: #37517e !important;
+
+}
+.navbar-brand{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+/* تنسيق قسم اللوجوهات */
+.clients {
+    padding: 25px 0;
+}
+
+.client-logo {
+    color: #93a2b8; /* لون رمادي هادي ومريح للعين */
+    transition: all 0.3s ease-in-out;
+    display: inline-block;
+    cursor: pointer;
+}
+
+/* حركة ناعمة جداً لما الماوس يلمس الكلمة */
+.client-logo:hover {
+    color: #37517e; /* لون الثيم الأساسي (الأزرق الغامق) */
+    transform: translateY(-3px); /* ترتفع لفوق سُمك بسيط جداً وشيك بدل التكبير المبالغ فيه */
+}
+/* تنسيق عام للـ FAQ Accordion */
+.faq .accordion-item {
+    border: none;
+    margin-bottom: 15px;
+    background-color: #fff;
+}
+
+.faq .accordion-button {
+    background-color: #fff;
+    color: #37517e; /* لون النص الغامق */
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    box-shadow: none;
+}
+
+/* لما السهم يكون مفتوح (Active) */
+.faq .accordion-button:not(.collapsed) {
+    background-color: #fff;
+    color: #47b2e4; /* لون العنوان لما يتفتح (السماوي) */
+    box-shadow: none;
+}
+
+/* تظبيط سهم الـ Accordion */
+.faq .accordion-button::after {
+    background-image: none;
+    content: "\f107"; /* كود أيقونة السهم من FontAwesome */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-size: 1.2rem;
+    color: #37517e;
+}
+
+.faq .accordion-button:not(.collapsed)::after {
+    content: "\f106"; /* كود السهم لأعلى لما يتفتح */
+    color: #47b2e4;
+    transform: none; /* نلغي الـ rotate الأصلي لإننا بنستخدم أيقونات تانية */
+}
+
+.faq .accordion-body {
+    border-top: none;
+    padding: 20px 30px; 
+}
+#header{
+    background-color: aqua;
+}
+/* ==========================================
+   إعدادات التجاوب الشاملة (Responsive CSS)
+   ========================================== */
+
+/* منع ظهور شريط تمرير أفقـي مزعج على الشاشات الصغيرة */
+body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* ضبط صور الموقع بالكامل لتكون مرنة ومتجاوبة */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ضبط الخريطة والفورم في قسم التواصل لتعمل بكفاءة على الموبايل والتابلت */
+@media (max-width: 992px) {
+    .contact iframe {
+        height: 250px !important;
+    }
+    
+    /* توسيط نصوص وتصميم الفوتر على الشاشات المتوسطة */
+    .footer-top .col-lg-3 {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    
+    .footer .social-links {
+        justify-content: center !important;
+    }
+}
+
+/* تنسيق شريط الاشتراك البريدي والناف بار للموبايل الصغير */
+@media (max-width: 576px) {
+    .footer-newsletter form {
+        flex-direction: column !important;
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+    }
+    
+    .footer-newsletter form input[type="email"] {
+        background: #fff !important;
+        border: 1px solid #dee2e6 !important;
+        border-radius: 50rem !important;
+        margin-bottom: 10px;
+        padding: 10px 15px;
+    }
+    
+    .footer-newsletter form input[type="submit"] {
+        width: 100%;
+        border-radius: 50rem !important;
+    }
+}   
